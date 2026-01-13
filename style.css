@@ -1,0 +1,42 @@
+body {
+    background-color: #efefef;
+}
+
+
+.top {
+    display: flex;
+}
+.item {
+    width: 50%;
+}
+.text {
+    font-size: 12px;
+}
+button.space {
+    padding-left: 5em;
+    padding-right: 5em;
+    height: 3em;
+}
+
+
+.main {
+    display: flex;
+}
+.item {
+    width: 50%;
+    /* height: 400px; */
+}
+.board {
+    overflow: auto;
+}
+.ok {
+    color: red;
+}
+.table {
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+.word {
+    padding-right: 1em;
+}

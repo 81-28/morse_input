@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <title>Morse_Input</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <p>
+      <h2>モールス入力</h2>
+      <div class="top">
+        <div class="item text">
+          スペースキーでモールス信号を入力しよう
+        </div>
+        <div class="item space_key">
+          <button id="space" class="space">Space Key</button>
+        </div>
+      </div>
+    </p>
+    <hr size="1">
+    <p>
+      <div class="main">
+        <div class="item board">
+          <h3>
+            <span id="Display"></span>
+          </h3>
+          <div id="hyakunin_0"></div>
+          <div id="issyu_0"></div>
+          <br>
+          <div id="hyakunin_1"></div>
+          <div id="issyu_1"></div>
+          <br>
+          <div id="hyakunin_2"></div>
+          <div id="issyu_2"></div>
+          <br>
+          <div id="hyakunin_3"></div>
+          <div id="issyu_3"></div>
+          <br>
+          <div id="hyakunin_4"></div>
+          <div id="issyu_4"></div>
+          <br>
+          <div id="issyu_5"></div>
+        </div>
+        <div class="item property">
+          <span id="Notice"></span>
+          <hr size="1">
+          <div>入力方式 : <span id="langDisplay"></span></div>
+          <details>
+            <summary>設定</summary>
+            <form name="form_t">
+              <li>ツーの秒数 : <input type="number" name="tt" value="150" placeholder="100">ms</li>
+              <li>変換の秒数 : <input type="number" name="bt" value="300" placeholder="200">ms</li>
+            </form>    
+          </details>
+          <div class="table">
+            <span id="Table"></span>
+          </div>
+        </div>
+      </div>
+    </p>
+    <!-- <p>
+      <input type="text" id="Textbox" readonly><br>
+      <button id="copy">Copy</button>
+    </p> -->
+    <script src="script.js"></script>
+  </body>
+</html>
